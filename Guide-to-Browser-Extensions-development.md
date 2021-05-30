@@ -10,21 +10,21 @@ This script runs as long as the extension is enabled.
 Usage (not limited to):
 1. check tabs url changes then update or redirect
 2. check tabs url then show different extensions popup
-3. handling messaging between different extensions layers. (ie. content_script communicate with background, save the data in localStorage)
+3. handling messaging between different extensions layers. (eg. content_script communicate with background, save the data in localStorage)
 4. data tracking
-5. update extensions icons (ie. To alert a user there is an context action for particular active web page)
+5. update extensions icons (eg. To alert a user there is an context action for particular active web page)
 
 ## Content Scripts
-This script allows accessing dom of the active web pages. Cannot call out directly to other spaces but can communicate with background scripts.
+This script allows accessing DOM of the active web pages. Cannot call out directly to other spaces but can communicate with background scripts.
 
 Loaded and run in context of particular url, controlled by `manifest.json` declarations
 ```
 content_scripts[{ "matches":[<url1>,<url2>] }]
 ```
 Usage (not limited to):
-1. extract dom data from web page of matched url
+1. extract DOM data from web page of matched url
 2. send/receive messages to/from background/content scripts for storage or further actions
-3. change DOM content (ie. add border/highlights, censoring or add to content)
+3. change DOM content (eg. add border/highlights, censoring or add to content)
 
 ## Browser Action / Page Action
 This allows for control on the extension in toolbar for user interactions using popup or sidebar. 
@@ -32,9 +32,9 @@ This allows for control on the extension in toolbar for user interactions using 
 ![popup](https://user-images.githubusercontent.com/71111901/120120358-bad2bf80-c16a-11eb-97a3-a09459b1b6a9.png)
 
 Usage (not limited to):
-1. Display data for user
-2. Allow user interactivity
-3. Send messages to content scripts for dom manipulation based on user actions
+1. display data for user
+2. allow user interactivity
+3. send messages to content scripts for DOM manipulation based on user actions
 
 ## More Info
 please refer to documentations:
